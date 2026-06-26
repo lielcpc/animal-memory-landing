@@ -50,6 +50,7 @@ body[dir="ltr"] {
 
 body[data-lang="he"] .hero-copy,
 body[data-lang="he"] .section-inner,
+body[data-lang="he"] .legal-hero,
 body[data-lang="he"] .legal-content,
 body[data-lang="he"] .footer-inner {
   direction: rtl;
@@ -607,6 +608,11 @@ body[dir="rtl"] .animal-cloud {
 
 .legal-hero {
   padding: 118px 20px 40px;
+  text-align: center;
+}
+
+.legal-hero h1 {
+  margin-inline: auto;
   text-align: center;
 }
 
